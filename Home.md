@@ -1,9 +1,9 @@
 # 機能一覧
 
-## 開発者補助
+## 開始時
 1. サブプロジェクトのパッケージ・ディレクトリ作成
 
-## CI（UT）
+## UT～
 1. DBマイグレーション：flyway
 1. Jar, War作成
 1. 自動テスト：JUnit + DBUnit + Selenide（Webのみ）
