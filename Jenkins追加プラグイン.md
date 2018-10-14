@@ -15,6 +15,7 @@
 * Build Trigger Badge Plugin：ジョブ実行が手動なのか自動なのかアイコンを視覚化
 * Clone Workspace SCM Plugin：ほかのジョブのワークスペースをコピー
 * Dry Run Plug-in：Dry Run（リハーサルテスト）を実施
+* Last Changes Plugin：SVNなどの差分比較
 
 ## システム
 * Thin Backup：Jenkinsのバックアップ
