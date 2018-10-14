@@ -22,5 +22,5 @@
 ：Email Extension Plugin：Eメールの拡張
 
 ## 参考
-[Jenkinsfile](https://qiita.com/Takumon/items/e266146c225d07b82c13)<br/>
-[Javaユーザに贈るJenkins 25のTips](https://www.slideshare.net/linoSth/javajenkins-25tips)
+* [Jenkinsfile](https://qiita.com/Takumon/items/e266146c225d07b82c13)<br/>
+* [Javaユーザに贈るJenkins 25のTips](https://www.slideshare.net/linoSth/javajenkins-25tips)
