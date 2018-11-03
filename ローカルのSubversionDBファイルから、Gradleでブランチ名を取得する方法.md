@@ -13,7 +13,7 @@ def getBranchName() {
     // SVN DBファイルがない場合、プロパティファイルの設定値を返す
     if (!snvDbFile.exists()) { return project.ext.branchName }
 
-    def sql = Sql.newInstance("jdbc:sqlite:${snvDbFile.path}", "org.sqlite.JDBC")
+    def sql = Sql.newInstance("jdbc:sqlite:${snvDbFile.path}", 'org.sqlite.JDBC')
     def branchName = ''
 
     sql.eachRow("select * from NODES where local_relpath = ''") {
