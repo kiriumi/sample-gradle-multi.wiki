@@ -1,3 +1,9 @@
+## Jarのバージョン管理
+* バージョン名は、バージョン管理ツールのブランチ名を使用する
+
+## Gradleラッパー
+* Basic認証の有効化：gradlew(.bat)のDEFAULT_JVM_OPTSに「"-Djdk.http.auth.tunneling.disabledSchemes=\\"\\""」を設定
+
 ## 5.0より廃止予定
 
 ### leftShift（<< も含む）
