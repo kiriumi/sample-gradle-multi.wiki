@@ -18,3 +18,6 @@
 
 ### 独自Gradleラッパータスク
 * 対策：wrapper.gradleVersionで指定
+
+### enableFeaturePreviewフラグ
+* 対策：maven-publishが使用する上記フラグがデフォルトから削除されるため、setting.gradleで定義
