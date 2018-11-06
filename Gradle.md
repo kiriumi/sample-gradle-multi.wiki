@@ -1,8 +1,13 @@
 ## Jarのバージョン管理
 * バージョン名は、バージョン管理ツールのブランチ名を使用する
 
-## Gradleラッパー
-* Basic認証の有効化：gradlew(.bat)のDEFAULT_JVM_OPTSに「"-Djdk.http.auth.tunneling.disabledSchemes=\\"\\""」を設定
+## ビルドスクリプトのクラスパス
+* buildSrc/build.gradleのdependenciesに定義することで、全てのビルドスクリプト（外部スクリプトも含む）にクラスパスが通る
+
+
+## プロキシ認証
+* gradle.buildにプロキシ認証情報とBasic認証の有効化設定を行うこと<br/>
+※Bssic認証の有効化：systemProp.jdk.http.auth.tunneling.disabledSchemes=""
 
 ## 5.0より廃止予定
 
